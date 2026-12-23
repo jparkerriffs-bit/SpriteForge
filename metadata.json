@@ -1,0 +1,6 @@
+{
+  "name": "General Sprite Forge",
+  "description": "Create, customize, animate, and export four original 16-bit General character sprite sheets with redesigned headdresses and consistent pixel-art styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
